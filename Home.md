@@ -1,5 +1,7 @@
 Welcome to the rfcs wiki!
 
+See more information on how to contribute in the [official docs](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages)
+
 How to contribute to this wiki:
 
 ## Using the UI
@@ -14,6 +16,3 @@ git clone git@github.com:inveniosoftware/rfcs.wiki.git
 ```
 
 Add / Edit the files you desire and commit them to the wiki, just as any other git repository. 
-
-
-See more information on how to contribute in the [official docs](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages)
