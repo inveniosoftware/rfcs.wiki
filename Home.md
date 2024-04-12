@@ -1,11 +1,8 @@
 Welcome to the rfcs wiki!
 
-See more information on how to contribute in the [official docs](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages)
+See specific information about contributing to Github wikis in the [official docs](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages)
 
 How to contribute to this wiki:
-
-## Using the UI
-
 
 ## Working locally
 
