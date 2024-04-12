@@ -5,6 +5,8 @@
 
 ### RFCs
 
+* [How to write an RFC](https://github.com/inveniosoftware/rfcs/blob/master/0000-template.md)
+
 #### Communities
 * [[RFC:-RDM-Communities | RFC:-RDM-Communities]]
 * [Communities records](https://github.com/inveniosoftware/rfcs/blob/master/rfcs/rdm-0048-communities-records.md)
