@@ -7,6 +7,7 @@
 
 #### Communities
 * [[RFC:-RDM-Communities | RFC:-RDM-Communities]]
+* [Communities records](https://github.com/inveniosoftware/rfcs/blob/master/rfcs/rdm-0048-communities-records.md)
 
 #### Other
 * [[RFC:-do-this-do-that | RFC:-do-this-do-that]]
