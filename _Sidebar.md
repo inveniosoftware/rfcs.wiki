@@ -4,7 +4,12 @@
 ***
 
 ### RFCs
+
+#### Communities
 * [[RFC:-RDM-Communities | RFC:-RDM-Communities]]
+
+#### Other
+* [[RFC:-do-this-do-that | RFC:-do-this-do-that]]
 
 ***
 
